@@ -1,0 +1,37 @@
+/*General/Universal Selector  */
+*{
+    color: rgb(31, 24, 24);
+}
+
+/* Type Selector */
+h3{
+    color: blanchedalmond;
+    background-color: brown;
+}
+
+/* Class and ID Selector */
+/* Class Selector */
+.first{
+    color: white;
+    background-color: blue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* ID Selector */
+#button{
+    color: aquamarine;
+    background-color: black;
+}
+/* Descendant Selector */
+p{
+    #green{
+        background-color: aqua;
+    }
+}
+
+/* Group Selector */
+    ol .brown,h4,h6{
+        color: white;
+        background-color: pink;
+    }
+
